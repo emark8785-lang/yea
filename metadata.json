@@ -1,0 +1,5 @@
+{
+  "name": "Gemini C++ Studio",
+  "description": "A high-performance C++ IDE powered by Gemini for intelligent autocompletion, code analysis, and simulated execution.",
+  "requestFramePermissions": []
+}
